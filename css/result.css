@@ -1,0 +1,164 @@
+/* .container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+} */
+
+
+/* RESULT SECTION */
+
+.result-section{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+margin-top:30px;
+}
+
+.result-section h2{
+color:#d4af37;
+margin-bottom:20px;
+}
+
+
+/* SELECT BOX */
+
+.select-box{
+margin-bottom:25px;
+}
+
+.select-box select{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #334155;
+background:#0f172a;
+color:white;
+}
+
+
+/* RESULT CARD */
+
+.result-card{
+background:#0f172a;
+padding:25px;
+border-radius:10px;
+border-left:4px solid #d4af37;
+}
+
+.result-card h3{
+color:#d4af37;
+margin-bottom:20px;
+}
+
+
+/* SUBJECT GRID */
+
+.marks-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+margin-bottom:20px;
+color:white;
+}
+
+
+/* SUMMARY */
+
+.result-summary p{
+font-size:18px;
+margin:8px 0;
+color:white;
+}
+
+.result-summary span{
+color:#d4af37;
+font-weight:bold;
+}
+/* =========================
+CGPA SECTION
+========================= */
+
+.cgpa-section{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+margin-top:30px;
+box-shadow:0 2px 10px rgba(0,0,0,0.4);
+}
+
+.cgpa-section h2{
+color:#d4af37;
+margin-bottom:20px;
+text-align:center;
+}
+
+
+/* =========================
+CGPA INPUT GRID
+========================= */
+
+.cgpa-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-bottom:20px;
+}
+
+
+/* =========================
+INPUT STYLE
+========================= */
+
+.cgpa-grid input{
+padding:12px 15px;
+border-radius:8px;
+border:1px solid #334155;
+background:#0f172a;
+color:white;
+font-size:16px;
+}
+
+.cgpa-grid input:focus{
+outline:none;
+border-color:#d4af37;
+}
+
+
+/* =========================
+CALCULATE BUTTON
+========================= */
+
+.cgpa-section button{
+display:block;
+width:200px;
+margin:0 auto;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#d4af37;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.cgpa-section button:hover{
+background:#b8962e;
+}
+
+
+/* =========================
+CGPA RESULT
+========================= */
+
+.cgpa-section h3{
+margin-top:20px;
+text-align:center;
+color:white;
+}
+
+#cgpaResult{
+color:#d4af37;
+font-size:22px;
+font-weight:bold;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add-student</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/addstudent.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+
+<div class="logo-box">
+<h2 class="logo">Student<span>MS</span></h2>
+ <p class="tagline">Manage Students Smartly</p>
+            </div>
+<ul class="navbar">
+ <li><a href="index.html">Home</a></li>
+<li><a href="#" class="active">Add Student</a></li>
+ <li><a href="viewresults.html">View Results</a></li>
+<li><a href="#">Results</a></li>
+</ul>
+<button class="signin-btn" onclick="handleAuth()">Login</button>
+</header>
+<main>
+ <section class="form-section">
+
+                <h2>Add Student Result</h2>
+
+ <form id="studentForm">
+
+<div class="form-row">
+ <div class="form-group">
+ <label>Student Name</label>
+ <input type="text" id="studentName" required>
+ </div>   
+
+<div class="form-group">
+<label>Roll Number</label>
+<input type="text" id="rollNumber" required>
+</div>
+ </div>
+ <h3>Subjects Marks</h3>
+<div class="form-grid">
+
+ <div class="form-group">
+ <label>Visual Programming (80)</label>
+<input type="number" id="vp" min="0" max="80" oninput="calculateResult()">
+</div>
+ <div class="form-group">
+<label>Operating System (80)</label>
+<input type="number" id="os" min="0" max="80" oninput="calculateResult()">
+ </div>
+ <div class="form-group">
+ <label>Human Computer Interaction (80)</label>
+ <input type="number" id="hci" min="0" max="80" oninput="calculateResult()">
+ </div>
+ <div class="form-group">
+ <label>Web Technology (80)</label>
+<input type="number" id="wt" min="0" max="80" oninput="calculateResult()">
+</div>
+
+  <div class="form-group">
+<label>Computer Architecture (80)</label>
+<input type="number" id="ca" min="0" max="80" oninput="calculateResult()">
+</div>
+
+ <div class="form-group">
+ <label>Fundamental to Management (80)</label>
+<input type="number" id="fm" min="0" max="80" oninput="calculateResult()">
+ </div>
+
+ </div>
+
+
+ <div class="form-row">
+
+    <div class="form-group">
+ <label>Total Marks</label>
+<input type="text" id="totalMarks" readonly>
+</div>
+ <div class="form-group">
+ <label>Obtained Marks</label>
+<input type="text" id="obtainedMarks" readonly>
+</div>
+</div>
+<div class="form-row">
+
+ <div class="form-group">
+<label>Grade</label>
+<input type="text" id="grade" readonly>
+</div>
+ <div class="form-group">
+  <label>GPA</label>
+ <input type="text" id="gpa" readonly>
+ </div>
+ </div>
+
+ <button type="submit" id="submitBtn">
+ Save Student
+ </button>
+ </form>
+</section>
+<footer class="footer">
+<div class="footer-content">
+<h3>🎓 StudentMS</h3>
+<p>BS Computer Science - 6th Semester</p>
+<p>Designed by AAAIA</p>
+<div class="footer-links">
+<a href="index.html">Home</a>
+ <a href="add-student.html">Add Student</a>
+ <a href="view-students.html">View Students</a>
+ <a href="results.html">Results</a>
+                    </div>
+ <p>&copy; 2026 StudentMS All rights reserved.</p>
+ </div>
+ </footer>
+    <script src="js/addstudent.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

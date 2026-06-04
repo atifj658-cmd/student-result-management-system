@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/result.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+
+<div class="logo-box">
+<h2 class="logo">Student<span>MS</span></h2>
+<p class="tagline">Manage Students Smartly</p>
+</div>
+
+<ul class="navbar">
+<li><a href="index.html">Home</a></li>
+<li><a href="addstudent.html">Add Student</a></li>
+<li><a href="viewresults.html">View Results</a></li>
+<li><a href="#" class="active">Results</a></li>
+</ul>
+
+<button class="signin-btn" onclick="handleAuth()">Login</button>
+
+</header>
+
+
+<main>
+
+<section class="result-section">
+
+<h2>GPA Calculation / Student Result</h2>
+
+<div class="select-box">
+
+<label>Select Student</label>
+
+<select id="studentSelect">
+<option value="">Select Student</option>
+</select>
+
+</div>
+
+
+<div class="result-card" id="resultCard">
+
+<h3 id="studentName"></h3>
+
+<div class="marks-grid">
+
+<div>Visual Programming : <span id="vp"></span></div>
+<div>Operating System : <span id="os"></span></div>
+<div>HCI : <span id="hci"></span></div>
+<div>Web Technology : <span id="wt"></span></div>
+<div>Computer Architecture : <span id="ca"></span></div>
+<div>Fundamental To Management : <span id="fm"></span></div>
+
+</div>
+
+<div class="result-summary">
+
+<p>Total Marks : <span id="total"></span></p>
+<p>Obtained Marks : <span id="obtained"></span></p>
+<p>Grade : <span id="grade"></span></p>
+<p>GPA : <span id="gpa"></span></p>
+
+</div>
+
+</div>
+
+</section>
+<section class="cgpa-section">
+
+<h2>CGPA Calculator</h2>
+
+<div class="cgpa-grid">
+
+<input type="number" step="0.01" id="sem1" placeholder="Semester 1 GPA" oninput="calculateCGPA()">
+<input type="number" step="0.01" id="sem2" placeholder="Semester 2 GPA" oninput="calculateCGPA()">
+<input type="number" step="0.01" id="sem3" placeholder="Semester 3 GPA" oninput="calculateCGPA()">
+<input type="number" step="0.01" id="sem4" placeholder="Semester 4 GPA" oninput="calculateCGPA()">
+<input type="number" step="0.01" id="sem5" placeholder="Semester 5 GPA" oninput="calculateCGPA()">
+<input type="number" step="0.01" id="sem6" placeholder="Semester 6 GPA" oninput="calculateCGPA()">
+
+</div>
+
+<button onclick="calculateCGPA()">Calculate CGPA</button>
+
+<h3>Your CGPA: <span id="cgpaResult">0.00</span></h3>
+
+</section>
+
+</main>
+
+</div>
+
+
+<footer class="footer">
+
+<div class="footer-content">
+
+<h3>🎓 StudentMS</h3>
+<p>BS Computer Science - 6th Semester</p>
+<p>Designed by AAAIA</p>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="addstudent.html">Add Student</a>
+<a href="viewresults.html">View Results</a>
+<a href="result.html">Results</a>
+</div>
+
+<p>&copy; 2026 StudentMS All rights reserved.</p>
+
+</div>
+
+</footer>
+
+<script src="js/result.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

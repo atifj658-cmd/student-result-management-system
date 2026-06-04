@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>View Results</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/viewresults.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HEADER SAME -->
+<header class="header">
+
+<div class="logo-box">
+<h2 class="logo">Student<span>MS</span></h2>
+<p class="tagline">Manage Students Smartly</p>
+</div>
+
+<ul class="navbar">
+<li><a href="index.html">Home</a></li>
+<li><a href="addstudent.html">Add Student</a></li>
+<li><a href="" class="active">View Results</a></li>
+<li><a href="result.html">Results</a></li>
+</ul>
+
+<button class="signin-btn" onclick="handleAuth()">Login</button>
+
+</header>
+
+
+<main>
+
+<section class="table-section">
+
+<h2>Student Results</h2>
+
+<div class="table-container">
+
+<table id="resultsTable">
+
+<thead>
+
+<tr>
+<th>Roll No</th>
+<th>Name</th>
+<th>Obtained</th>
+<th>Total</th>
+<th>Grade</th>
+<th>GPA</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody id="resultsBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<footer class="footer">
+<div class="footer-content">
+
+<h3>🎓 StudentMS</h3>
+<p>BS Computer Science - 6th Semester</p>
+<p>Designed by AAAIA</p>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="addstudent.html">Add Student</a>
+<a href="viewresults.html">View Results</a>
+<a href="result.html">Results</a>
+</div>
+
+<p>&copy; 2026 StudentMS All rights reserved.</p>
+
+</div>
+</footer>
+
+
+<script src="js/viewresults.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>
